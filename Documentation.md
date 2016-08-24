@@ -1,3 +1,4 @@
 Documentation about implementation's details
 * [Kernel](./Documentation:-Kernel-rules)
 * [GameObject/Components](./Documentation:-GameObject---Components)
+* [Junkyard & Garbage Collection](./)
