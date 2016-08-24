@@ -1,0 +1,1 @@
+Detailed documentation about implementation
