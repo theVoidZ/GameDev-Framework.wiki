@@ -13,4 +13,5 @@ Afterward, when attaching a __GarbageCollector__ component to a scene, it will b
 >The __reason__ for creating a __junkyard__  is to separate the GarbageCollector from the kernel-code and allow the creation of varity of GarbageCollector.
 However, the *junkyard* container has a specific signature.
 
+#### Garbage Collection mechanism
 ![garbage](http://image.k-upload.com/view-img-norm_2016-08-24-105526aafgarbagecolle.png "Garbage Collection")
